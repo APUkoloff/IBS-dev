@@ -1,0 +1,16 @@
+{
+  "counters": {
+    "reader": 5,
+    "staff": 2,
+    "lease": 1,
+    "media": 1011,
+    "street": 1,
+    "house": 1,
+    "department": 1,
+    "room": 1,
+    "placement": 2,
+    "mediaType": 2,
+    "genre": 3,
+    "publisher": 3
+  }
+}

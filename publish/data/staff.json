@@ -1,0 +1,26 @@
+[
+  {
+    "index": 1,
+    "nameF": "\u0418\u0432\u0430\u043D\u043E\u0432",
+    "nameI": "\u0418\u0432\u0430\u043D",
+    "nameO": "\u0418\u0432\u0430\u043D\u043E\u0432\u0438\u0447",
+    "assignment": 1,
+    "email": "admin@ibs.local",
+    "phone": "\u002B7(495)123-45-67",
+    "passwordHash": "8C6976E5B5410415BDE908BD4DEE15DFB167A9C873FC4BB8A81F6F2AB448A918",
+    "role": "Administrator",
+    "fullName": "\u0418\u0432\u0430\u043D\u043E\u0432 \u0418\u0432\u0430\u043D \u0418\u0432\u0430\u043D\u043E\u0432\u0438\u0447"
+  },
+  {
+    "index": 2,
+    "nameF": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430",
+    "nameI": "\u041C\u0430\u0440\u0438\u044F",
+    "nameO": "\u0421\u0435\u0440\u0433\u0435\u0435\u0432\u043D\u0430",
+    "assignment": 1,
+    "email": "librarian@ibs.local",
+    "phone": "\u002B7(495)765-43-21",
+    "passwordHash": "76B5A357391276B282A516F54F48EF3C207F46D8192DC58C208D5183D38415F8",
+    "role": "Librarian",
+    "fullName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430 \u041C\u0430\u0440\u0438\u044F \u0421\u0435\u0440\u0433\u0435\u0435\u0432\u043D\u0430"
+  }
+]

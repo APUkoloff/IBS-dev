@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "shelf": 1,
+    "roomId": 1,
+    "deptId": 1
+  },
+  {
+    "id": 2,
+    "shelf": 2,
+    "roomId": 1,
+    "deptId": 1
+  }
+]
